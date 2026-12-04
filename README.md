@@ -20,7 +20,7 @@ I believe great software comes from thoughtful engineering, sensible trade-offs,
 
 Still200 helps developers and small teams catch API downtime, missed cron jobs, and silent background task failures before their users do.
 
-I designed, built, and operate the platform end to end, including its distributed monitoring infrastructure, web application, public status pages, notification delivery, and iOS companion app.
+I designed, built, and operate the platform end to end, including its distributed monitoring infrastructure, web application, public status pages, and notification delivery.
 
 **Engineering highlights:**
 
@@ -31,11 +31,11 @@ I designed, built, and operate the platform end to end, including its distribute
 - **Webhooks:** Event delivery with persisted delivery records, retries, and PostgreSQL-backed background processing.
 - **Public status pages:** Customer-facing service health dashboards with configurable monitored components.
 - **Developer SDK:** Published `still200-sdk`, a Python package supporting synchronous and asynchronous cron monitoring through decorators.
-- **Full-stack ownership:** API design, database architecture, infrastructure, billing, frontend, documentation, and mobile development.
+- **Full-stack ownership:** API design, database architecture, infrastructure, billing, frontend, and documentation.
 
-**Stack:** Python · FastAPI · PostgreSQL · Redis · NATS JetStream · React · TypeScript · SwiftUI · Docker
+**Stack:** Python · FastAPI · PostgreSQL · Redis · NATS JetStream · React · TypeScript · Docker
 
-🌐 [Website](https://still200.com) · 📚 [Documentation](https://docs.still200.com) · 📦 [Python SDK](https://pypi.org/project/still200-sdk/) · 📐 [Architecture Deep Dive](https://blog.byteslab.io/posts/still200-system-architecture/) · 📱 [iOS App](https://apps.apple.com/us/app/still200/id6770858177)
+🌐 [Website](https://still200.com) · 📚 [Documentation](https://docs.still200.com) · 📦 [Python SDK](https://pypi.org/project/still200-sdk/) · 📐 [Architecture Deep Dive](https://blog.byteslab.io/posts/still200-system-architecture/)
 
 ### ✉️ [KindlyNote](https://kindlynote.app) — Thoughtful messages, powered by AI
 
@@ -63,6 +63,7 @@ Built and launched as an independent product, with a focus on simplicity, user e
 ## 📱 Other Products I've Shipped
 
 ### [Illumity](https://apps.apple.com/us/app/illumity/id6759741620)
+
 An AI-powered image generation app for iOS, combining a native SwiftUI experience with a high-concurrency FastAPI backend.
 
 Built with StoreKit 2 for credit-based purchases and Supabase for authentication and storage.
@@ -70,28 +71,30 @@ Built with StoreKit 2 for credit-based purchases and Supabase for authentication
 📐 [Architecture Deep Dive](docs/illumity-architecture.md) · 📱 [App Store](https://apps.apple.com/us/app/illumity/id6759741620)
 
 ### [Filmster](https://apps.apple.com/us/app/filmster/id6502289556)
+
 A native iOS entertainment companion for discovering movies and TV shows.
 
 ### [Torqy](https://apps.apple.com/us/app/torqy/id6475610114)
+
 An iOS vehicle maintenance tracker designed to make car ownership easier to manage.
 
 ---
 
 ## 🛠️ Technologies I Work With
 
-**Languages**
+### Languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-**Backend & Distributed Systems**
+### Backend & Distributed Systems
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white) ![NATS](https://img.shields.io/badge/NATS-27AAE1?style=flat-square&logo=natsdotio&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
 
-**AI, Web & Mobile**
+### AI, Web & Mobile
 
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white) ![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white) ![HTMX](https://img.shields.io/badge/HTMX-3366CC?style=flat-square&logo=htmx&logoColor=white) ![SwiftUI](https://img.shields.io/badge/SwiftUI-F05138?style=flat-square&logo=swift&logoColor=white)
 
-**Cloud & Infrastructure**
+### Cloud & Infrastructure
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
