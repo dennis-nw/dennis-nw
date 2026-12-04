@@ -20,7 +20,7 @@ I believe great software comes from thoughtful engineering, sensible trade-offs,
 
 Still200 helps developers and small teams catch API downtime, missed cron jobs, and silent background task failures before their users do.
 
-I designed, built, and operate the platform end to end, including its distributed monitoring infrastructure, web application, public status pages, notification delivery, and iOS companion app.
+I designed, built, and operate the platform end to end, including its distributed monitoring infrastructure, web application, public status pages, and notification delivery.
 
 **Engineering highlights:**
 
@@ -31,11 +31,11 @@ I designed, built, and operate the platform end to end, including its distribute
 - **Webhooks:** Event delivery with persisted delivery records, retries, and PostgreSQL-backed background processing.
 - **Public status pages:** Customer-facing service health dashboards with configurable monitored components.
 - **Developer SDK:** Published `still200-sdk`, a Python package supporting synchronous and asynchronous cron monitoring through decorators.
-- **Full-stack ownership:** API design, database architecture, infrastructure, billing, frontend, documentation, and mobile development.
+- **Full-stack ownership:** API design, database architecture, infrastructure, billing, frontend, and documentation.
 
-**Stack:** Python · FastAPI · PostgreSQL · Redis · NATS JetStream · React · TypeScript · SwiftUI · Docker
+**Stack:** Python · FastAPI · PostgreSQL · Redis · NATS JetStream · React · TypeScript · Docker
 
-🌐 [Website](https://still200.com) · 📚 [Documentation](https://docs.still200.com) · 📦 [Python SDK](https://pypi.org/project/still200-sdk/) · 📐 [Architecture Deep Dive](https://blog.byteslab.io/posts/still200-system-architecture/) · 📱 [iOS App](https://apps.apple.com/us/app/still200/id6770858177)
+🌐 [Website](https://still200.com) · 📚 [Documentation](https://docs.still200.com) · 📦 [Python SDK](https://pypi.org/project/still200-sdk/) · 📐 [Architecture Deep Dive](https://blog.byteslab.io/posts/still200-system-architecture/)
 
 ### ✉️ [KindlyNote](https://kindlynote.app) — Thoughtful messages, powered by AI
 
@@ -81,7 +81,7 @@ An iOS vehicle maintenance tracker designed to make car ownership easier to mana
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 **Backend & Distributed Systems**
 
